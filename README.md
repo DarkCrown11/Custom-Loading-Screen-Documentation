@@ -31,7 +31,19 @@ A customizable loading screen that can be quickly configured and runs on the Unr
 Also if you have a questions you can ask the discord or social media accounts @akcrowngames.<br/>
 If you have a picture or video, It may take me less time to fix this.
 - This plugin is not compatible with only C++ projects. It is managed with blueprint.
+- This plugin runs on the client side; therefore, no issues were encountered during multiplayer tests.
 - Your Custom Loading Screen Save file location `Your Project File->Config->CustomLoadingScreenSave`.
 
 Supported Platforms:
 - Windows
+
+## Features
+- You can customize the loading screen as you wish via the interface.
+- You can create multiple loading screens and switch between them during the game.
+- You can localize the text on the loading screen using the `Unreal Engine Localization Dashboard`. ⚠️ Please review the Localization Documentation first.
+- Client side plugin, no issues were encountered during multiplayer tests.
+
+## Setup
+- After purchasing the plugin from the [FAB](https://www.fab.com/listings/94414fa0-1955-4720-9168-05f87dbdc542) and installing it on the engine, you can enable
+the plugin in `Edit->Plugins->Loading Screen->Custom Loading Screen` and restart the engine. Congratulations, you have completed the setup.
+
