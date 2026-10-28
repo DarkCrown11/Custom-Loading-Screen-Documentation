@@ -73,7 +73,7 @@ For this reason, I recommend selecting the loading screen for Level 2 at the beg
 1. Open the Level Blueprint for Level 1.
 2. Find the Event BeginPlay node and connect the Change Loading Screen node.
 3. Enter the name of your chosen loading screen in the `Loading Screen File Name` field.
-Important Things to Consider there is has some limitations.</br>
+Important Things to Consider there is has some limitations.
 
 1. Using a different loading screen for the Main Menu</br>
 If you want to show a different loading screen when the player clicks the Main Menu button, you must place the Change Loading Screen node before the Open Level node that is triggered by the button.
