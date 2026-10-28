@@ -53,7 +53,7 @@ First, there are two different loading screen methods.
 - Multiple Loading Screens: In this mode, you can create multiple loading screens and manually assign a loading screen to each level before creating it.
 
 ## Single Loading Screen
-With this method, you only need to create a loading screen using the Custom Loading Screen interface.\n
+With this method, you only need to create a loading screen using the Custom Loading Screen interface.</br>
 The created loading screen will be shown during every level transition.
 
 ## Multiple Loading Screens
@@ -61,10 +61,10 @@ The created loading screen will be shown during every level transition.
 1. Loading screens are always selected before entering a new level. For example, the loading screen for Level 2 must be selected inside level 1.
 2. ⚠️ The last selected loading screen will be used for every level transition until you select a different one using the Change Loading Screen node.
 
-This method is a little more complicated. You will still create loading screens using the Custom Loading Screen interface.\n
+This method is a little more complicated. You will still create loading screens using the Custom Loading Screen interface.</br>
 - First, create a default loading screen in case something goes wrong. Then, export it.
-File path: `Your Project Folder -> Config Folder`\n
-When exporting a loading screen, <ins>don't forget to give it a name. Do not use spaces or special characters in file names</ins>!\n
+File path: `Your Project Folder -> Config Folder`</br>
+When exporting a loading screen, <ins>don't forget to give it a name. Do not use spaces or special characters in file names</ins>!</br>
 You can now create and export as many loading screens as you want using the same method.
 <ins>When you are finished, import the default loading screen you created earlier. The loading screen currently shown in the interface is always selected as the default loading screen</ins>.
 - Selecting a Loading Screen
@@ -74,8 +74,8 @@ For this reason, I recommend selecting the loading screen for Level 2 at the beg
 To do this:
 1. Open the Level Blueprint for Level 1.
 2. Find the Event BeginPlay node and connect the Change Loading Screen node.
-3. Enter the name of your chosen loading screen in the `Loading Screen File Name` field.\n
-Important Things to Consider there is has some limitations.\n
+3. Enter the name of your chosen loading screen in the `Loading Screen File Name` field.</br>
+Important Things to Consider there is has some limitations.</br>
 1. Using a different loading screen for the Main Menu
 If you want to show a different loading screen when the player clicks the Main Menu button, you must place the Change Loading Screen node before the Open Level node that is triggered by the button.
 2. Loading Level 2 directly
