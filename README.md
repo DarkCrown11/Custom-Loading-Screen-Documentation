@@ -72,7 +72,7 @@ For example, let's say you want to travel from Level 1 to Level 2. To reduce fre
 For this reason, I recommend selecting the loading screen for Level 2 at the beginning of Level 1. To do this:
 1. Open the Level Blueprint for Level 1.
 2. Find the Event BeginPlay node and connect the Change Loading Screen node.
-3. Enter the name of your chosen loading screen in the `Loading Screen File Name` field.</br>
+3. Enter the name of your chosen loading screen in the `Loading Screen File Name` field.
 Important Things to Consider there is has some limitations.</br>
 
 1. Using a different loading screen for the Main Menu</br>
