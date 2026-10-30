@@ -52,11 +52,11 @@ First, there are two different loading screen methods.
 - Single Loading Screen: In this mode, the same loading screen is shown during every level transition.
 - Multiple Loading Screens: In this mode, you can create multiple loading screens and manually assign a loading screen to each level before creating it.
 
-## Single Loading Screen
+- ## Single Loading Screen
 With this method, you only need to create a loading screen using the Custom Loading Screen interface.</br>
 The created loading screen will be shown during every level transition.
 
-## Multiple Loading Screens
+- ## Multiple Loading Screens
 ℹ️ Things to Know Before You Start
 1. Loading screens are always selected before entering a new level. For example, the loading screen for Level 2 must be selected inside level 1.
 2. ⚠️ The last selected loading screen will be used for every level transition until you select a different one using the Change Loading Screen node.
