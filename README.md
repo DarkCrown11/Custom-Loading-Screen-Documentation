@@ -9,7 +9,7 @@ Unreal Engine Custom Loading Screen V0.1.0 Documentation
 - [How To Use](#how-to-use)
     - [Single Loading Screen](#single-loading-screen)
     - [Multiple Loading Screens](#multiple-loading-screens)
-    - [Console Interface](#console-interface)
+    - [Loading Screen Interface](#loading-screen-interface)
     - [Nodes](#nodes)
         - [Event Construct Console](#event-construct-console)
         - [Clear Console](#clear-console)
@@ -82,7 +82,7 @@ If the player loads Level 2 directly, the loading screen selected for Level 2 wi
 To fix this, you need to save the selected loading screen using `Unreal Engine's SaveGame Blueprint`.
 For more information, please check the Loading Screen Save section.
 
-# Console Interface
+# Loading Screen Interface
 Loading Screen Preview</br>
 In this section, you can add some items to your loading screen and edit their properties using the panel on the right side of the screen.</br>
 ⚠️ Any changes you make in this section are saved automatically. However, to save your Startup Screen and Loading Screen settings, you must click the Save button!
