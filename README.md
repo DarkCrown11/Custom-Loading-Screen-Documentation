@@ -81,3 +81,8 @@ If you want to show a different loading screen when the player clicks the Main M
 If the player loads Level 2 directly, the loading screen selected for Level 2 will not appear automatically.
 To fix this, you need to save the selected loading screen using `Unreal Engine's SaveGame Blueprint`.
 For more information, please check the Loading Screen Save section.
+
+# Console Interface
+Loading Screen Preview</br>
+In this section, you can add some items to your loading screen and edit their properties using the panel on the right side of the screen.</br>
+⚠️ Any changes you make in this section are saved automatically. However, to save your Startup Screen and Loading Screen settings, you must click the Save button!
