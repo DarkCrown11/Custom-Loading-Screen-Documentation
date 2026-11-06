@@ -90,6 +90,7 @@ In this section, you can add some items to your loading screen and edit their pr
 
 ## Fonts
 https://github.com/user-attachments/assets/7f8361b1-fdd0-4c6d-850a-36664c982a86
+
 After importing your own fonts into Unreal Engine, you can select them from this section and use them for any text item.</br>
 Roboto is added by default. If you cannot see it, click the Reset button to restore it.</br>
 ⚠️If you are using multiple loading screens and any of them uses a custom font, that font must always be included in the Fonts list.
