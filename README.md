@@ -96,4 +96,10 @@ Roboto is added by default. If you cannot see it, click the Reset button to rest
 ⚠️If you are using multiple loading screens and any of them uses a custom font, that font must always be included in the Fonts list.
 
 ## Startup And Loading Screen Settings
-ℹ️ Videos displayed on the screen must be in <b>Bink</b> or <b>MP4</b> format. Bink format offers better performance for game engines.
+ℹ️ Videos displayed on the screen must be in <b>Bink</b> or <b>MP4</b> format. Bink format offers better performance for game engines.<br/>
+- First, place your video file in the following folder: `Your Project Folder -> Content -> Movies Folder`<br/>
+Next, copy the name of the video you want to display (without the file extension) and enter it in the Movie Name field in the interface.<br/>
+- Movie playback type<br/>
+<b>Normal</b>: The video continues playing until it finishes, even if the level has already loaded (if bWaitForMoviesToComplete is enabled).<br/>
+<b>Looped</b>: The video keeps restarting until the level is fully loaded. As soon as loading is complete, the video stops immediately.<br/>
+<b>Loading Loop</b>: Even if the level finishes loading, the video continues playing until the current playback reaches the end. Then it stops.
