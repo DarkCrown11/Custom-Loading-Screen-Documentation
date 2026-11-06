@@ -11,6 +11,7 @@ Unreal Engine Custom Loading Screen V0.1.0 Documentation
     - [Multiple Loading Screens](#multiple-loading-screens)
     - [Loading Screen Interface](#loading-screen-interface)
         - [Fonts](#fonts)
+        - [Startup And Loading Screen Settings](#startup-and-loading-screen-settings)
     - [Nodes](#nodes)
         - [Event Construct Console](#event-construct-console)
         - [Clear Console](#clear-console)
@@ -88,8 +89,11 @@ Loading Screen Preview<br/>
 In this section, you can add some items to your loading screen and edit their properties using the panel on the right side of the screen.<br/>
 ⚠️ Any changes you make in this section are saved automatically. However, to save your Startup Screen and Loading Screen settings, you must click the Save button!
 
-## Fonts<br/>
+## Fonts
 ![Fonts](https://github.com/user-attachments/assets/7f8361b1-fdd0-4c6d-850a-36664c982a86)<br/>
 After importing your own fonts into Unreal Engine, you can select them from this section and use them for any text item.<br/>
 Roboto is added by default. If you cannot see it, click the Reset button to restore it.<br/>
 ⚠️If you are using multiple loading screens and any of them uses a custom font, that font must always be included in the Fonts list.
+
+## Startup And Loading Screen Settings
+ℹ️ Videos displayed on the screen must be in <b>Bink</b> or <b>MP4</b> format. Bink format offers better performance for game engines.
