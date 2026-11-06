@@ -85,8 +85,7 @@ To fix this, you need to save the selected loading screen using `Unreal Engine's
 For more information, please check the Loading Screen Save section.
 
 # Loading Screen Interface
-![Loading Screen Interface 1](https://github.com/user-attachments/assets/32d6c5ed-2f84-4012-9b3a-996c78545c5c)<br/>
-![Loading Screen Interface 2](https://github.com/user-attachments/assets/22befc04-8ac9-487f-9ad1-2e9d43576e36)<br/>
+![Loading Screen Interface](https://github.com/user-attachments/assets/5c06eeb7-b5e8-4ce0-b8a2-37e6e7a0b0e8)<br/>
 Loading Screen Preview<br/>
 In this section, you can add some items to your loading screen and edit their properties using the panel on the right side of the screen.<br/>
 ⚠️ Any changes you make in this section are saved automatically. However, to save your Startup Screen and Loading Screen settings, you must click the Save button!
