@@ -12,6 +12,7 @@ Unreal Engine Custom Loading Screen V0.1.0 Documentation
     - [Loading Screen Interface](#loading-screen-interface)
         - [Fonts](#fonts)
         - [Startup And Loading Screen Settings](#startup-and-loading-screen-settings)
+        - [Preview Screen](#preview-screen)
     - [Nodes](#nodes)
         - [Event Construct Console](#event-construct-console)
         - [Clear Console](#clear-console)
@@ -113,3 +114,13 @@ Next, copy the name of the video you want to display (without the file extension
 - <b>Screen Timeout</b>: This option is only available when `Stop Mode is set to Wait for Timeout`.
 The loading screen will remain visible for the specified number of seconds and will close when the time runs out.
 -1 is the minimum value and has no effect.
+
+## Preview Screen
+The Preview Screen is an interface where you can customize your loading screen. It works similarly to the User Widget interface.<br/>
+There are several items you can add such as Text, Border and Progress Bar. When you add an item, you can select it and view its properties in the Properties panel on the right side.<br/>
+All items share some common settings, which work just like the settings in User Widgets. These settings are:<br/>
+- <b>Anchor Point</b>: Determines where the item is attached to the screen.
+- <b>Pivot</b>: Defines the item's center point, shown as a red dot.
+- <b>Position</b>: Allows you to move the item anywhere on the screen by setting its distance from the anchor point.
+- <b>Z Order</b>: Determines which items appear in front of or behind other items. Higher values appear on top.
+
