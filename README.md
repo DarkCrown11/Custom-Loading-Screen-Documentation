@@ -116,6 +116,7 @@ The loading screen will remain visible for the specified number of seconds and w
 -1 is the minimum value and has no effect.
 
 ## Preview Screen
+![Preview Screen](https://github.com/user-attachments/assets/ba0012ac-e086-45c9-9f81-4ebfa1a855a7)<br/>
 The Preview Screen is an interface where you can customize your loading screen. It works similarly to the User Widget interface.<br/>
 There are several items you can add such as Text, Border and Progress Bar. When you add an item, you can select it and view its properties in the Properties panel on the right side.<br/>
 All items share some common settings, which work just like the settings in User Widgets. These settings are:<br/>
