@@ -108,3 +108,6 @@ Next, copy the name of the video you want to display (without the file extension
 <b>Wait for Load to Complete</b>: The loading screen will close automatically as soon as the new level has finished loading.<br/>
 <b>Wait for Timeout</b>: The loading screen will remain visible for the time specified in Screen Timeout. When the time runs out, the loading screen will close even if the new level has not finished loading yet.<br/>
 <b>Wait for Manual Stop</b>: The loading screen will remain visible until the `Stop Loading Screen` node is triggered somewhere in the new level.<br/>
+- <b>Screen Timeout</b>: This option is only available when `Stop Mode is set to Wait for Timeout`.
+The loading screen will remain visible for the specified number of seconds and will close when the time runs out.
+-1 is the minimum value and has no effect.
