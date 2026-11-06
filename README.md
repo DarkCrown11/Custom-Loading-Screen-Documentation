@@ -100,6 +100,11 @@ Roboto is added by default. If you cannot see it, click the Reset button to rest
 - First, place your video file in the following folder: `Your Project Folder -> Content -> Movies Folder`<br/>
 Next, copy the name of the video you want to display (without the file extension) and enter it in the Movie Name field in the interface.<br/>
 - Movie playback type<br/>
-<b>Normal</b>: The video continues playing until it finishes, even if the level has already loaded (if bWaitForMoviesToComplete is enabled).<br/>
+<b>Normal</b>: The video continues playing until it finishes, even if the level has already loaded.<br/>
 <b>Looped</b>: The video keeps restarting until the level is fully loaded. As soon as loading is complete, the video stops immediately.<br/>
-<b>Loading Loop</b>: Even if the level finishes loading, the video continues playing until the current playback reaches the end. Then it stops.
+<b>Loading Loop</b>: Even if the level finishes loading, the video continues playing until the current playback reaches the end. Then it stops.<br/>
+- Stop Mode<br/>
+<b>Wait for Any Key</b>: The loading screen will remain visible until the player presses any key.<br/>
+<b>Wait for Load to Complete</b>: The loading screen will close automatically as soon as the new level has finished loading.<br/>
+<b>Wait for Timeout</b>: The loading screen will remain visible for the time specified in Screen Timeout. When the time runs out, the loading screen will close even if the new level has not finished loading yet.<br/>
+<b>Wait for Manual Stop</b>: The loading screen will remain visible until the `Stop Loading Screen` node is triggered somewhere in the new level.<br/>
