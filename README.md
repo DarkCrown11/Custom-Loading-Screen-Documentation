@@ -143,7 +143,8 @@ For the Border item, you can set its width, height, rotation, and border color.
 The progress bar is actually simulated. It works in three stages:<br/>
 1. Fast Progress: The bar fills quickly at the beginning.
 2. Slow Progress: When it reaches the first target value, it slows down until it reaches the second target value. Then it stops.
-3. Loading Complete: When the new level finishes loading, the bar immediately jumps to 100%.<br/>
+3. Loading Complete: When the new level finishes loading, the bar immediately jumps to 100%.
+
 Currently, the progress bar has very limited settings. I will try to improve its controls in future updates.<br/>
 You can also customize the bar's Fill Type and Colors however you like.<br/>
 
