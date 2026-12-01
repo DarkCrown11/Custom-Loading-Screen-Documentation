@@ -17,6 +17,7 @@ Unreal Engine Custom Loading Screen V0.1.0 Documentation
             - [Border](#border)
             - [ProgressBar](#progressbar)
         - [Localization Settings](#localization-settings)
+        - [Loading Screen Save](#loading-screen-save)
     - [Nodes](#nodes)
         - [Event Construct Console](#event-construct-console)
         - [Clear Console](#clear-console)
@@ -87,7 +88,7 @@ If you want to show a different loading screen when the player clicks the Main M
 2. Loading Level 2 directly<br/>
 If the player loads Level 2 directly, the loading screen selected for Level 2 will not appear automatically.
 To fix this, you need to save the selected loading screen using `Unreal Engine's SaveGame Blueprint`.
-For more information, please check the Loading Screen Save section.
+For more information, please check the [Loading Screen Save](#loading-screen-save) section.
 
 # Loading Screen Interface
 ![Loading Screen Interface](https://github.com/user-attachments/assets/5c06eeb7-b5e8-4ce0-b8a2-37e6e7a0b0e8)<br/>
@@ -167,3 +168,20 @@ Setting Up Localization. After enabling Localization Text, follow these steps:<b
 After completing these steps, you will be able to find your text entries in the Localization Dashboard.<br/>
 ℹ️If you encounter any problems, you can also set the translations manually using the String Table located here:<br/>
 `Plugins or Engine Plugins/CustomLoadingScreen/CustomLoadingScreenContent/Localization` Just be careful when setting the IDs.
+
+## Loading Screen Save
+Saving and Loading the Selected Loading Screen<br/>
+![LoadingScreenSave](https://github.com/user-attachments/assets/2da2b702-2fe3-487f-9b2e-0dc7aded656c)<br/>
+First, add a String variable named Loading Screen to your SaveGame Blueprint.<br/>
+Saving the Loading Screen:<br/>
+![LoadingScreenSave](https://github.com/user-attachments/assets/b5b51b52-49fc-497a-9194-228305c1f061)<br/>
+When the player clicks the Save Game button, use the `Get Loading Screen` node to update the Loading Screen variable.
+This allows you to save the last used loading screen.<br/>
+⚠️The `Get Loading Screen` node only returns the name of the last displayed loading screen.<br/>
+Loading the Saved Loading Screen:<br/>
+![LoadingScreenSave](https://github.com/user-attachments/assets/5092d2d0-d4cb-4c17-a138-47bca23a94bd)<br/>
+When the player clicks the Load Game button, Get the Loading Screen variable from your save file.
+Pass its value to the `Change Loading Screen` node.<br/>
+After that, use the `Open Level` node to start loading the target level.<br/>
+⚠️You must perform these steps in this order. This ensures that the correct loading screen is selected and displayed before the new level starts loading.
+
