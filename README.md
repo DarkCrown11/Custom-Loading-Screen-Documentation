@@ -47,7 +47,7 @@ Supported Platforms:
 ## Features
 - You can customize the loading screen as you wish via the interface.
 - You can create multiple loading screens and switch between them during the game.
-- You can localize the text on the loading screen using the `Unreal Engine Localization Dashboard`. ⚠️ Please review the Localization Documentation first.
+- You can localize the text on the loading screen using the `Unreal Engine Localization Dashboard`. ⚠️ Please review the [Localization Settings](#localization-settings) first.
 - Client side plugin, no issues were encountered during multiplayer tests.
 
 ## Setup
