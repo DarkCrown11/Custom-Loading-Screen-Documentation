@@ -13,6 +13,9 @@ Unreal Engine Custom Loading Screen V0.1.0 Documentation
         - [Fonts](#fonts)
         - [Startup And Loading Screen Settings](#startup-and-loading-screen-settings)
         - [Preview Screen](#preview-screen)
+            - [Text](#text)
+            - [Border](#border)
+            - [ProgressBar](#progressbar)
     - [Nodes](#nodes)
         - [Event Construct Console](#event-construct-console)
         - [Clear Console](#clear-console)
@@ -124,4 +127,23 @@ All items share some common settings, which work just like the settings in User 
 - <b>Pivot</b>: Defines the item's center point, shown as a red dot.
 - <b>Position</b>: Allows you to move the item anywhere on the screen by setting its distance from the anchor point.
 - <b>Z Order</b>: Determines which items appear in front of or behind other items. Higher values appear on top.
+
+## Text
+Click the + button next to the Text Block to add multiple text items. You can add up to 9 text items.<br/>
+After adding them, you can set their playback order sequential or random and choose how often the text changes.<br/>
+In the Font Family section, you can select one of the fonts you have added.<br/>
+⚠️ The selected font must always be included in the Fonts section, even if it is not used by any other loading screen.<br/>
+Loading Complete Text: Sets the text that will appear when the new level has finished loading.<br/>
+Localization Text: Allows you to use Unreal Engine's Localization Dashboard. For more information, please check the Localization Settings🛑 section.<br/>
+
+## Border
+For the Border item, you can set its width, height, rotation, and border color.
+
+## ProgressBar
+The progress bar is actually simulated. It works in three stages:<br/>
+1. Fast Progress: The bar fills quickly at the beginning.
+2. Slow Progress: When it reaches the first target value, it slows down until it reaches the second target value. Then it stops.
+3. Loading Complete: When the new level finishes loading, the bar immediately jumps to 100%.
+Currently, the progress bar has very limited settings. I will try to improve its controls in future updates.<br/>
+You can also customize the bar's Fill Type and Colors however you like.<br/>
 
