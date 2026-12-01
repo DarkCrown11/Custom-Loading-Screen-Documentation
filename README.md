@@ -129,6 +129,7 @@ All items share some common settings, which work just like the settings in User 
 - <b>Z Order</b>: Determines which items appear in front of or behind other items. Higher values appear on top.
 
 ## Text
+![Text](https://github.com/user-attachments/assets/07ca0396-c7d9-4bed-af28-8b17e440832f)<br/>
 Click the + button next to the Text Block to add multiple text items. You can add up to 9 text items.<br/>
 After adding them, you can set their playback order sequential or random and choose how often the text changes.<br/>
 In the Font Family section, you can select one of the fonts you have added.<br/>
@@ -137,9 +138,11 @@ Loading Complete Text: Sets the text that will appear when the new level has fin
 Localization Text: Allows you to use Unreal Engine's Localization Dashboard. For more information, please check the Localization Settings🛑 section.<br/>
 
 ## Border
+![Border](https://github.com/user-attachments/assets/58cf767c-4bb6-40eb-808e-e9267b8bd074)<br/>
 For the Border item, you can set its width, height, rotation, and border color.
 
 ## ProgressBar
+![ProgressBar](https://github.com/user-attachments/assets/80c97c0a-4b28-424d-8d2f-97b8aa00d5ad)<br/>
 The progress bar is actually simulated. It works in three stages:<br/>
 1. Fast Progress: The bar fills quickly at the beginning.
 2. Slow Progress: When it reaches the first target value, it slows down until it reaches the second target value. Then it stops.
