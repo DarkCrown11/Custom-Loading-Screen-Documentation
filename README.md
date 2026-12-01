@@ -16,6 +16,7 @@ Unreal Engine Custom Loading Screen V0.1.0 Documentation
             - [Text](#text)
             - [Border](#border)
             - [ProgressBar](#progressbar)
+        - [Localization Settings](#localization-settings)
     - [Nodes](#nodes)
         - [Event Construct Console](#event-construct-console)
         - [Clear Console](#clear-console)
@@ -135,7 +136,7 @@ After adding them, you can set their playback order sequential or random and cho
 In the Font Family section, you can select one of the fonts you have added.<br/>
 ⚠️ The selected font must always be included in the Fonts section, even if it is not used by any other loading screen.<br/>
 Loading Complete Text: Sets the text that will appear when the new level has finished loading.<br/>
-Localization Text: Allows you to use Unreal Engine's Localization Dashboard. For more information, please check the Localization Settings🛑 section.<br/>
+Localization Text: Allows you to use Unreal Engine's Localization Dashboard. For more information, please check the [Localization Settings](#localization-settings) section.<br/>
 
 ## Border
 ![Border](https://github.com/user-attachments/assets/58cf767c-4bb6-40eb-808e-e9267b8bd074)<br/>
@@ -150,4 +151,6 @@ The progress bar is actually simulated. It works in three stages:<br/>
 
 Currently, the progress bar has very limited settings. I will try to improve its controls in future updates.<br/>
 You can also customize the bar's Fill Type and Colors however you like.<br/>
+
+## Localization Settings
 
