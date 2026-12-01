@@ -153,4 +153,17 @@ Currently, the progress bar has very limited settings. I will try to improve its
 You can also customize the bar's Fill Type and Colors however you like.<br/>
 
 ## Localization Settings
+![LocalizationSettings](https://github.com/user-attachments/assets/7c74bb1f-fbbf-4687-9cc9-cfc0839bc7dd)<br/>
+After enabling Localization Text, you will see IDs in the Text Block section. Each ID uses the name of its text item.<br/>
+ℹ️Every text item has its own ID. This means that if you create another text item with the same name in a different loading screen and enable Localization Text, its localization settings will be loaded automatically.<br/>
+![DashboardSettings](https://github.com/user-attachments/assets/988fda88-0c86-4f6e-a92b-e587c79fef99)<br/>
+Setting Up Localization. After enabling Localization Text, follow these steps:<br/>
+1. Open the Localization Dashboard.
+2. Enable <b>Gather From Packages</b>.
+3. Add <b>Include Path Wildcards</b>.
+4. Paste the following path into the empty field: `Plugins/CustomLoadingScreen/Content/*`
+5. Click <b>Gather Text</b>.
 
+After completing these steps, you will be able to find your text entries in the Localization Dashboard.<br/>
+ℹ️If you encounter any problems, you can also set the translations manually using the String Table located here:<br/>
+`Plugins or Engine Plugins/CustomLoadingScreen/CustomLoadingScreenContent/Localization` Just be careful when setting the IDs.
