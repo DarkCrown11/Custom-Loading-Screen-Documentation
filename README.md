@@ -113,7 +113,7 @@ Next, copy the name of the video you want to display (without the file extension
 The loading screen will remain visible for the specified number of seconds and will close when the time runs out.
 -1 is the minimum value and has no effect.
 
-## Preview Screen
+# Preview Screen
 ![Preview Screen](https://github.com/user-attachments/assets/ba0012ac-e086-45c9-9f81-4ebfa1a855a7)<br/>
 The Preview Screen is an interface where you can customize your loading screen. It works similarly to the User Widget interface.<br/>
 There are several items you can add such as Text, Border and Progress Bar. When you add an item, you can select it and view its properties in the Properties panel on the right side.<br/>
@@ -178,3 +178,20 @@ Pass its value to the `Change Loading Screen` node.<br/>
 After that, use the `Open Level` node to start loading the target level.<br/>
 ⚠️You must perform these steps in this order. This ensures that the correct loading screen is selected and displayed before the new level starts loading.
 
+# Nodes
+## Change Loading Screen
+![ChangeLoadingScreen](https://github.com/user-attachments/assets/9024c4c9-ce14-4f9f-99ab-51c5efeaf9d6)<br/>
+⚠️You must use this node before changing levels❗<br/>
+Enter the name of your created loading screen in the <b>File Name</b> field. The selected loading screen will be displayed when you travel to the next level.<br/>
+To use your default loading screen, simply enter `Default` in the File Name field.<br/>
+ℹ️If possible, try to use this node as early as possible in the current level.<br/>
+Example: Use this node in the Event BeginPlay of Level 1. This way, the selected loading screen will be displayed when transitioning to Level 2.
+Using the node this way can help reduce freezing during level transitions and slightly improve performance.
+
+## Get Loading Screen
+![GetLoadingScreeb](https://github.com/user-attachments/assets/6344f13f-2121-4b5d-b0f5-af5cb2b08e6b)<br/>
+Returns the name of the <ins>last used</ins> loading screen.
+
+## Stop Loading Screen
+![StopLoadingScreen](https://github.com/user-attachments/assets/82c99ed1-8f1a-40bf-909a-5ce8cd1c3558)<br/>
+If the loading screen's <b>Stop Mode</b> is set to <b>Wait for Manual Stop</b>, it will remain visible after entering the new level until this node is triggered.
