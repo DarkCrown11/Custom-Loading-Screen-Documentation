@@ -68,7 +68,7 @@ When exporting a loading screen, <ins>don't forget to give it a name. Do not use
 You can now create and export as many loading screens as you want using the same method.
 <ins>When you are finished, import the default loading screen you created earlier. The loading screen currently shown in the interface is always selected as the default loading screen</ins>.
 - Selecting a Loading Screen<br/>
-After creating your loading screens, you can choose which one to use with `Change Loading Screen node`. My recommend method;<br/>
+After creating your loading screens, you can choose which one to use with `[Change Loading Screen](#change-loading-screen) node`. My recommend method;<br/>
 For example, let's say you want to travel from Level 1 to Level 2. To reduce freezing during the level transition, the loading screen needs to be cached before the transition starts.
 For this reason, I recommend selecting the loading screen for Level 2 at the beginning of Level 1. To do this:
 1. Open the Level Blueprint for Level 1.
