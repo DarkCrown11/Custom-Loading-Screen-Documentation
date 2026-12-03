@@ -190,7 +190,7 @@ Using the node this way can help reduce freezing during level transitions and sl
 
 ## Get Loading Screen
 ![GetLoadingScreeb](https://github.com/user-attachments/assets/6344f13f-2121-4b5d-b0f5-af5cb2b08e6b)<br/>
-Returns the name of the <ins>last used</ins> loading screen.
+Returns the name of the <ins>last displayed</ins> loading screen.
 
 ## Stop Loading Screen
 ![StopLoadingScreen](https://github.com/user-attachments/assets/82c99ed1-8f1a-40bf-909a-5ce8cd1c3558)<br/>
