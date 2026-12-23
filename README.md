@@ -1,5 +1,5 @@
-# Custom-Loading-Screen-V0.1.0-Documentation
-Unreal Engine Custom Loading Screen V0.1.0 Documentation
+# Custom-Loading-Screen-Documentation
+Unreal Engine Custom Loading Screen Documentation
 ![image](https://github.com/user-attachments/assets/ff4993b2-0adc-4c1f-a846-9e2b4dfbbbe9)
 ## Contents
 - [About](#about)
